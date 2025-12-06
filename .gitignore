@@ -1,0 +1,79 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.log
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- .cheetah folder (your file) ---
+.cheetah/
+
+# --- Environment variables ---
+.env
+*.env
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Dash / Cache ---
+.cache/
+*.db
+*.sqlite3
+
+# --- Sensitive / Auto-generated files ---
+README_OPENROUTER_SETUP.md
+
+# --- JSON data (optional: KEEP or IGNORE) ---
+# Uncomment if you want to ignore them:
+# *.json
+# But your datasets seem important → keep them
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Videos / Large Media ---
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# EXCEPTION: Keep videos inside assets folder
+!assets/*.mp4
+
+# --- Node/npm ---
+node_modules/
+npm-debug.log*
+
+# --- Temporary files ---
+*.tmp
+*.temp
+
+# --- Build / Distribution ---
+dist/
+build/
+*.bak
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Streamlit / Dash runtime ---
+.streamlit/
+
+# --- Render deployment ---
+gunicorn.log
+
+
+*.json
