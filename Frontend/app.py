@@ -567,7 +567,6 @@ def navigate(drug_drug, food_drug, history, about, medical,image):
     
     return routes.get(button_id, '/')
 
-if __name__ == '__main__':
-    print("🚀 Starting DDI Chatbot Dashboard...")
-    print("📱 Open your browser and navigate to: http://127.0.0.1:8050")
-    app.run(debug=True, port=8050)
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 8050))
+    app.run_server(host="0.0.0.0", port=port, debug=False)
